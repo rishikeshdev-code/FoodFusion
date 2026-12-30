@@ -58,6 +58,11 @@ npm run dev
 
 ---
 
+## 📄 License & Support
+
+Licensed under the **MIT License**.  
+⭐ **If you found FoodFusion helpful, consider giving this repo a star!**
+
 ## 👤 Author
 
 **Rishikesh Dubey** — [@rishikeshdev-code](https://github.com/rishikeshdev-code)
